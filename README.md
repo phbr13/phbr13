@@ -37,3 +37,7 @@ Gosto de programar em **JavaScript** e atualmente estou me aprofundando em **C**
 
 
 ![Visitas ao perfil](https://komarev.com/ghpvc/?username=phbr13)
+
+![Estatísticas](./profile/stats.svg)
+
+![Linguagens mais usadas](./profile/top-langs.svg)
