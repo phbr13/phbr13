@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">GitHub de phbr13, Rank: B-</title>
-        <desc id="descId">Total de estrelas: 23, Total de Commits  (Ano passado) : 103, Total de PRs: 27, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
+        <title id="titleId">GitHub de phbr13, Rank: C+</title>
+        <desc id="descId">Total de estrelas: 23, Total de Commits  : 219, Total de PRs: 27, Total de Issues: 0, Contribuiu para (ano passado): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 185.60017921469262;
+        stroke-dashoffset: 190.1064803836228;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          B-
+          C+
         </text>
       
         </g>
@@ -178,13 +178,13 @@
       <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/>
     </svg>
   
-      <text class="stat  bold" x="25" y="12.5">Total de Commits (Ano passado):</text>
+      <text class="stat  bold" x="25" y="12.5">Total de Commits:</text>
       <text
         class="stat  bold"
         x="274.01"
         y="12.5"
         data-testid="commits"
-      >103</text>
+      >219</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
