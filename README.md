@@ -34,3 +34,6 @@ Gosto de programar em **JavaScript** e atualmente estou me aprofundando em **C**
   <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=ppppppppphhhhhhhhhhh&color=2C2F33&logoColor=white&labelColor=1a1a1a&style=flat-square" height="26" alt="discord" />
   <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=phborges2006@gmail.com&color=2C2F33&logoColor=white&labelColor=1a1a1a&style=flat-square" height="26" alt="gmail" />
 </p>
+
+
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=phbr13)
