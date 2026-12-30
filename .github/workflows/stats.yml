@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&locale=pt-br&custom_title=GitHub%20de%20${{ github.repository_owner }}
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&locale=pt-br&custom_title=GitHub%20de%20${{ github.repository_owner }}&include_all_commits=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
